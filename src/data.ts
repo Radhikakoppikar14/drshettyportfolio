@@ -378,6 +378,44 @@ export const consultants: Consultant[] = [
     image: '/images/doctor-rajesh.jpg',
     imgPos: '50% 5%',
   },
+  {
+    name: 'Dr. Abhishek Shetty',
+    role: 'Consultant Endodontist & Dental Surgeon',
+    creds: 'BDS, MDS (Conservative Dentistry & Endodontics)',
+    exp: '15–18 years of experience',
+    points: [
+      'MDS in Conservative Dentistry and Endodontics, AECS Maaruti College of Dental Sciences & Research Centre, Bengaluru',
+      'Root canal treatment (single and multi-sitting), microscopic endodontics and retreatment of failed root canals',
+      'Aesthetic restorations and dental implants',
+    ],
+    bio: [
+      'Dr. Abhishek Shetty (also listed as Dr. Abhishek Kumar Shetty) is a consultant endodontist and dental surgeon based in Bengaluru. He holds a BDS from SDM College of Dental Sciences, Dharwad, and an MDS in Conservative Dentistry and Endodontics from AECS Maaruti College of Dental Sciences & Research Centre, Bengaluru.',
+      'He has roughly 15–18 years of clinical experience and specializes in root canal treatments (single and multi-sitting), microscopic endodontics, endodontic retreatment, aesthetic restorations and dental implants.',
+    ],
+    details: [
+      { title: 'Education', items: [
+        'BDS, SDM College of Dental Sciences, Dharwad',
+        'MDS in Conservative Dentistry & Endodontics, AECS Maaruti College of Dental Sciences & Research Centre, Bengaluru',
+      ] },
+      { title: 'Registration', items: ['Karnataka State Dental Council (KSDC 21879A)'] },
+      { title: 'Areas of expertise', items: [
+        'Root canal therapy, single and multi-sitting',
+        'Microscopic endodontics',
+        'Retreatment of failed root canals',
+        'Tooth pain and decay',
+        'Aesthetic restorations',
+        'Dental implants',
+      ] },
+      { title: 'Practice locations in Bengaluru', items: [
+        'HSR Layout and South Bengaluru, including Svasti Heart and Dental Care',
+        'RxDx Clinics, Whitefield (typically Mondays and Wednesdays) and Malleswaram, with in-clinic and teleconsultations',
+        'Also associated with hospital and clinic networks in Bengaluru, such as Narayana Health and Manipal Health Enterprises',
+        'Availability and schedules can vary by centre, so please confirm before visiting',
+      ] },
+    ],
+    image: '/images/doctor-abhishek.jpg',
+    imgPos: '50% 5%',
+  },
 ];
 
 // All are dental specialists, so they also appear on the Dental Care page.
