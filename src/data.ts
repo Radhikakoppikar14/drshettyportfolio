@@ -413,7 +413,7 @@ export const consultants: Consultant[] = [
         'Availability and schedules can vary by centre, so please confirm before visiting',
       ] },
     ],
-    image: '/images/doctor-abhishek.jpg',
+    image: '/images/doctor-abhishek1.jpg',
     imgPos: '50% 5%',
   },
 ];
