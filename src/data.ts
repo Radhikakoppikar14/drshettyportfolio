@@ -413,7 +413,47 @@ export const consultants: Consultant[] = [
         'Availability and schedules can vary by centre, so please confirm before visiting',
       ] },
     ],
-    image: '/images/doctor-abhishek1.jpg',
+    image: '/images/doctor-abhishek.jpg',
+    imgPos: '50% 5%',
+  },
+  {
+    name: 'Dr. Lokesh Babu',
+    role: 'Consultant Oral & Maxillofacial Surgeon & Implantologist',
+    creds: 'MDS (Maxillofacial Surgery), FICOI',
+    exp: '15+ years in implantology',
+    points: [
+      'MDS in Maxillofacial Surgery, Government Dental College, Bangalore (2005)',
+      'Minor and major maxillofacial surgeries, including facial trauma, jaw cysts and tumours',
+      'Dental implants for partial and full mouth rehabilitation, including cortico-basal implants and immediate loading',
+    ],
+    bio: [
+      'Dr. Lokesh Babu is a Consultant Oral and Maxillofacial Surgeon and Implantologist at Manipal Hospital, Varthur. He was previously a consultant at Sakra Hospital, Narayana Hrudayalaya (HSR Layout), Axiss Dental Clinics and others.',
+      'He graduated from A.B. Shetty Memorial Institute of Dental Sciences, Mangalore, in 2000, where he won several gold medals for the highest marks in various subjects, along with the Best Student and Best Outgoing Student awards (2000) and the International School of Dentist award.',
+      'He secured 2nd rank in the AIIMS, New Delhi postgraduate entrance examination (2001) and 3rd rank in PGI Chandigarh (2002). He completed his MDS in Maxillofacial Surgery at Government Dental College, Bangalore, in 2005, and received his FICOI (Fellow of the International Congress of Oral Implantologists) in 2014.',
+      'Dr. Lokesh performs minor and major maxillofacial surgeries, including facial trauma, jaw cysts and tumours. He has practised dental implantology for more than 15 years, in partial and full mouth rehabilitations, including cortico-basal implants and immediate loading in selected cases.',
+    ],
+    details: [
+      { title: 'Education and training', items: [
+        'BDS, A.B. Shetty Memorial Institute of Dental Sciences, Mangalore (2000)',
+        'MDS in Maxillofacial Surgery, Government Dental College, Bangalore (2005)',
+        'FICOI, Fellow of the International Congress of Oral Implantologists (2014)',
+      ] },
+      { title: 'Awards and ranks', items: [
+        'Several gold medals for the highest marks in various subjects',
+        'Best Student and Best Outgoing Student awards (2000)',
+        'International School of Dentist award',
+        '2nd rank, AIIMS New Delhi postgraduate entrance (2001)',
+        '3rd rank, PGI Chandigarh postgraduate entrance (2002)',
+      ] },
+      { title: 'Areas of expertise', items: [
+        'Minor and major maxillofacial surgery',
+        'Facial trauma',
+        'Jaw cysts and tumours',
+        'Dental implantology, partial and full mouth rehabilitation',
+        'Cortico-basal implants and immediate loading in selected cases',
+      ] },
+    ],
+    image: '/images/doctor-lokesh.jpg',
     imgPos: '50% 5%',
   },
 ];
